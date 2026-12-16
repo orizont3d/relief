@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+type: software
+title: "@orizont3d/relief"
+abstract: "Terrain analysis on an elevation grid: slope, aspect, TRI, TPI, curvature, sky view factor, geomorphons, hillshade and relief classes. Pure TypeScript, no DOM, no map library."
+authors:
+  - family-names: Alexa
+    given-names: Cristina
+    affiliation: "MapTheClouds"
+repository-code: "https://github.com/orizont3d/relief"
+version: 0.1.0
+license: MIT
+keywords:
+  - terrain analysis
+  - hillshade
+  - geomorphons
+  - elevation
+  - maps

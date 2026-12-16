@@ -1,0 +1,58 @@
+{
+  "name": "@orizont3d/relief",
+  "version": "0.1.0",
+  "description": "Terrain analysis on an elevation grid: slope, aspect, TRI, TPI, curvature, sky view factor, geomorphons, hillshade and relief classes. Pure TypeScript, no DOM, no map library.",
+  "keywords": [
+    "terrain",
+    "dem",
+    "slope",
+    "aspect",
+    "hillshade",
+    "geomorphons",
+    "sky-view-factor",
+    "relief",
+    "map",
+    "gis",
+    "orizont"
+  ],
+  "homepage": "https://github.com/orizont3d/relief#readme",
+  "bugs": {
+    "url": "https://github.com/orizont3d/relief/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/orizont3d/relief.git"
+  },
+  "license": "MIT",
+  "author": "Alexa Cristina (MapTheClouds)",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "sideEffects": false,
+  "files": [
+    "dist",
+    "THIRD_PARTY.md"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.6.0",
+    "vitest": "^5.1.2"
+  }
+}
